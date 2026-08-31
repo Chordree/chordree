@@ -1,4 +1,4 @@
-# Hi, I'm Abbey 👋
+# Hi, I'm Abiodun 👋
 
 Machine Learning and Software Engineer skilled in **Python, JavaScript, Node.js, Django, LLM fine-tuning, and agentic AI systems.**
 
