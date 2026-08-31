@@ -3,7 +3,7 @@
 Machine Learning and Software Engineer skilled in **Python, JavaScript, Node.js, Django, LLM fine-tuning, and agentic AI systems.**
 
 ## 🔭 What I work on
-- Fine-tuning and evaluating Large Language Models (LLMs) — including SFT and RLHF workflows for code interpretation tasks
+- Fine-tuning and evaluating Large Language Models (LLMs), including SFT and RLHF workflows for code interpretation tasks
 - Building and testing APIs for agentic AI task execution, tool interactions, and output validation
 - Backend engineering: REST APIs, microservices, and platform development (Python, Node.js, Express.js, Django, MongoDB)
 - Evaluating AI-generated code and optimizing prompts for reasoning and tool-use tasks
@@ -14,11 +14,11 @@ Machine Learning and Software Engineer skilled in **Python, JavaScript, Node.js,
 - **Backend Engineer** @ Cronos Disruptor 
 
 ## 🚀 Featured Projects
-- **OpenAI API Chat Application** — chat app integrating LLM capabilities
-- **Unbeatable Tic-Tac-Toe AI** — Minimax algorithm implementation
-- **Django Weather App** — built with the OpenWeather API
-- **DMM (Vehicle Sharing Platform)** — APIs for listings, bookings, and wallets
-- **The Market Hub (E-Commerce Platform)** — APIs for individual merchant storefronts
+- **OpenAI API Chat Application**: chat app integrating LLM capabilities
+- **Unbeatable Tic-Tac-Toe AI** : Minimax algorithm implementation
+- **Django Weather App** : built with the OpenWeather API
+- **DMM (Vehicle Sharing Platform)**: APIs for listings, bookings, and wallets
+- **The Market Hub (E-Commerce Platform)**: APIs for individual merchant storefronts
 
 ## 🛠️ Tech Stack
 `Python` `JavaScript` `Node.js` `Express.js` `Django` `React.js` `MongoDB` `SQL` `AWS`
