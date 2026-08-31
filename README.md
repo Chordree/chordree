@@ -15,8 +15,8 @@ Machine Learning and Software Engineer skilled in **Python, JavaScript, Node.js,
 
 ## 🚀 Featured Projects
 - **OpenAI API Chat Application**: chat app integrating LLM capabilities
-- **Unbeatable Tic-Tac-Toe AI** : Minimax algorithm implementation
-- **Django Weather App** : built with the OpenWeather API
+- **Unbeatable Tic-Tac-Toe AI**: Minimax algorithm implementation
+- **Django Weather App**: built with the OpenWeather API
 - **DMM (Vehicle Sharing Platform)**: APIs for listings, bookings, and wallets
 - **The Market Hub (E-Commerce Platform)**: APIs for individual merchant storefronts
 
